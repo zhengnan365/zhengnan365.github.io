@@ -46,6 +46,7 @@ body { padding-top: 50px; font-size: 18px; line-height: 1.65; }
   padding: 2px;
   border: 1px solid #d5dce4;
   object-fit: cover;
+  object-position: center 15%;
   box-shadow: 0 5px 14px rgba(4, 51, 97, .18);
 }
 header .profile-position { display: inline-block; margin-top: .2rem; font-size: 15px; line-height: 1.4; }
@@ -256,6 +257,7 @@ html[data-theme="dark"] .pub-links button { color: #d8e0e8; border-color: #71819
 
 @media (max-width: 960px) {
   body { padding: 92px 15px 0; }
+  html[data-lang="en"] .wrapper > section { text-align: left; text-justify: auto; }
   .wrapper > section > section,
   .hero-intro { scroll-margin-top: 108px; }
   .wrapper > header { padding-top: 2rem; }

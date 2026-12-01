@@ -16,17 +16,31 @@
 </nav>
 
 <script>
+var topnav = document.querySelector('.topnav');
 var links = document.getElementById('myLinks');
 var navLinks = Array.from(document.querySelectorAll('.topnav #myLinks a'));
 var navTargets = [];
 var lastActiveLink;
 var updatePending = false;
+var lastScrollY = window.scrollY;
+
+function updateMobileHeader() {
+  var currentScrollY = window.scrollY;
+  var mobile = window.matchMedia('(max-width: 960px)').matches;
+  var hidden = mobile && currentScrollY > 120 && currentScrollY - lastScrollY > 12;
+  var shown = !mobile || currentScrollY < 72 || lastScrollY - currentScrollY > 12;
+  if (hidden || shown) {
+    topnav.classList.toggle('mobile-header-hidden', hidden);
+  }
+  if (Math.abs(currentScrollY - lastScrollY) > 12 || shown) {
+    lastScrollY = currentScrollY;
+  }
+}
 
 function updateActiveSection() {
   updatePending = false;
   if (!navTargets.length) return;
-  var marker = document.querySelector('.topnav').getBoundingClientRect().bottom +
-    (window.matchMedia('(max-width: 960px)').matches ? 68 : 24);
+  var marker = links.getBoundingClientRect().bottom + 24;
   var activeIndex = 0;
   navTargets.forEach(function(target, index) {
     if (target && target.getBoundingClientRect().top <= marker) activeIndex = index;
@@ -57,8 +71,12 @@ function scheduleActiveSectionUpdate() {
   requestAnimationFrame(updateActiveSection);
 }
 
-window.addEventListener('scroll', scheduleActiveSectionUpdate, { passive: true });
+window.addEventListener('scroll', function() {
+  updateMobileHeader();
+  scheduleActiveSectionUpdate();
+}, { passive: true });
 window.addEventListener('resize', function() {
+  updateMobileHeader();
   lastActiveLink = null;
   scheduleActiveSectionUpdate();
 });
