@@ -12,13 +12,13 @@ main:
     template: research
     enabled: true
     title_zh: 研究方向
-    title_en: Research Interests
+    title_en: Interests
     url: "#research"
   - key: projects
     template: projects
     enabled: true
     title_zh: 科研项目
-    title_en: Research Projects
+    title_en: Projects
     url: "#projects"
   - key: publications
     template: publications

@@ -1,6 +1,9 @@
 {% comment %}Fixed navy navigation adapted from yaoyao-liu/personal-website.{% endcomment %}
 <nav class="topnav" aria-label="Site navigation">
-  <a class="topnav-brand" href="#about"><span class="i18n-zh">{{ site.title_zh }}</span><span class="i18n-en">{{ site.title }}</span></a>
+  <a class="topnav-brand" href="#about">
+    <span class="topnav-brand-name"><span class="i18n-zh">{{ site.title_zh }}</span><span class="i18n-en">{{ site.title }}</span></span>
+    <span class="topnav-brand-affiliation"><span class="i18n-zh">{{ site.affiliation_zh }}</span><span class="i18n-en">{{ site.affiliation }}</span></span>
+  </a>
 
   <div id="myLinks">
     {% include navigation.html %}
@@ -10,52 +13,64 @@
     <button type="button" data-language-toggle aria-label="Switch to English">EN</button>
     <button type="button" data-theme-toggle aria-label="切换到深色模式"><i class="fa-regular fa-moon" aria-hidden="true"></i></button>
   </div>
-
-  <button type="button" class="icon" aria-label="Toggle navigation" aria-controls="myLinks" aria-expanded="false">
-    <span class="icon-wrap">
-      <i class="fa fa-bars icon-bars"></i>
-      <i class="fa fa-xmark icon-xmark"></i>
-    </span>
-  </button>
 </nav>
 
 <script>
 var links = document.getElementById('myLinks');
-var menuButton = document.querySelector('.topnav button.icon');
-var mobileNavigation = window.matchMedia('(max-width: 960px)');
-
-function setMenuOpen(open) {
-  var expanded = mobileNavigation.matches && open;
-  links.classList.toggle('open', expanded);
-  links.hidden = mobileNavigation.matches && !expanded;
-  menuButton.classList.toggle('active', expanded);
-  menuButton.setAttribute('aria-expanded', String(expanded));
-}
-
-menuButton.addEventListener('click', function() {
-  setMenuOpen(!links.classList.contains('open'));
-});
-mobileNavigation.addEventListener('change', function() { setMenuOpen(false); });
-setMenuOpen(false);
-
-document.querySelectorAll('.topnav #myLinks a').forEach(function(link) {
-  link.addEventListener('click', function() { setMenuOpen(false); });
-});
-
 var navLinks = Array.from(document.querySelectorAll('.topnav #myLinks a'));
-var navTargets = navLinks.map(function(link) {
-  return document.querySelector(link.getAttribute('href'));
-}).filter(Boolean);
+var navTargets = [];
+var lastActiveLink;
+var updatePending = false;
 
-if ('IntersectionObserver' in window) {
-  var observer = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (!entry.isIntersecting) return;
-      navLinks.forEach(function(link) {
-        link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
-      });
+function updateActiveSection() {
+  updatePending = false;
+  if (!navTargets.length) return;
+  var marker = document.querySelector('.topnav').getBoundingClientRect().bottom +
+    (window.matchMedia('(max-width: 960px)').matches ? 68 : 24);
+  var activeIndex = 0;
+  navTargets.forEach(function(target, index) {
+    if (target && target.getBoundingClientRect().top <= marker) activeIndex = index;
+  });
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+    activeIndex = navTargets.length - 1;
+  }
+  var activeLink = navLinks[activeIndex];
+  navLinks.forEach(function(link) {
+    link.classList.toggle('active', link === activeLink);
+    if (link === activeLink) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+  if (window.matchMedia('(max-width: 960px)').matches && activeLink !== lastActiveLink) {
+    var container = links.getBoundingClientRect();
+    var item = activeLink.getBoundingClientRect();
+    links.scrollTo({
+      left: links.scrollLeft + item.left - container.left - (container.width - item.width) / 2,
+      behavior: 'smooth'
     });
-  }, { rootMargin: '-15% 0px -75% 0px' });
-  navTargets.forEach(function(target) { observer.observe(target); });
+  }
+  lastActiveLink = activeLink;
 }
+
+function scheduleActiveSectionUpdate() {
+  if (updatePending) return;
+  updatePending = true;
+  requestAnimationFrame(updateActiveSection);
+}
+
+window.addEventListener('scroll', scheduleActiveSectionUpdate, { passive: true });
+window.addEventListener('resize', function() {
+  lastActiveLink = null;
+  scheduleActiveSectionUpdate();
+});
+document.querySelector('[data-language-toggle]').addEventListener('click', function() {
+  lastActiveLink = null;
+  scheduleActiveSectionUpdate();
+});
+window.addEventListener('load', scheduleActiveSectionUpdate);
+document.addEventListener('DOMContentLoaded', function() {
+  navTargets = navLinks.map(function(link) {
+    return document.querySelector(link.getAttribute('href'));
+  });
+  scheduleActiveSectionUpdate();
+});
 </script>

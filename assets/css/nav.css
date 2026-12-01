@@ -23,19 +23,14 @@
     margin-right: calc(50% - 480px);
 }
 
-.topnav button.icon {
-    display: none;
-}
-
-.topnav #myLinks[hidden] { display: none !important; }
-
 .topnav-controls {
     position: absolute;
-    top: 5px;
+    top: 0;
     right: 18px;
     display: flex;
     align-items: center;
     gap: 7px;
+    height: 48px;
 }
 
 .topnav-controls button {
@@ -61,12 +56,28 @@
 .topnav .topnav-brand {
     float: left;
     margin-left: calc(50% - 480px);
-    padding: 10px 0 9px;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    height: 48px;
+    box-sizing: border-box;
+    padding: 10px 0;
     color: #fff;
+    text-decoration: none;
     font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     font-size: 17px;
     font-weight: 650;
     letter-spacing: 0.02em;
+}
+
+.topnav-brand-name { line-height: 28px; }
+.topnav-brand-affiliation {
+    color: rgba(255,255,255,0.85);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1;
+    white-space: nowrap;
 }
 
 /* Style the links inside the navigation bar */
@@ -177,77 +188,62 @@
     .topnav a.normal        { padding: 11px 7px; }
 }
 
-/* ─── Responsive: mobile (hamburger menu) ─── */
+/* ─── Responsive: mobile quick navigation ─── */
 @media print, screen and (max-width: 960px) {
 
     .topnav .topnav-brand {
         margin-left: 28px;
-        padding-top: 9px;
-        padding-bottom: 9px;
     }
 
     .topnav a.normal::after { display: none; }
 
     .topnav #myLinks {
         display: flex;
+        position: fixed;
+        top: 48px;
+        left: 0;
+        right: 0;
+        height: 44px;
+        box-sizing: border-box;
         float: none;
-        clear: both;
-        flex-direction: column;
-        margin-right: 0;
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.35s ease-in-out;
+        align-items: center;
+        gap: 4px;
+        margin: 0;
+        padding: 0 12px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        scrollbar-width: none;
+        touch-action: pan-x;
+        -webkit-overflow-scrolling: touch;
+        background: rgba(19, 41, 75, 0.82);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 3px 10px rgba(0,0,0,0.12);
     }
 
-    .topnav-controls { right: 72px; }
-
-    .topnav #myLinks.open {
-        max-height: 600px;
-    }
+    .topnav #myLinks::-webkit-scrollbar { display: none; }
+    .topnav-controls { right: 16px; }
 
     .topnav a.normal {
         color: white;
         float: none;
-        padding: 14px 16px;
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        height: 34px;
+        box-sizing: border-box;
+        padding: 0 12px;
         text-decoration: none;
-        font-size: 16px;
-        display: block;
+        font-size: 14px;
+        border-radius: 17px;
     }
 
-    .topnav button.icon {
-        color: white;
-        display: block;
-        padding: 10px 16px;
-        font-size: 17px;
-        position: absolute;
-        right: 0;
-        top: 0;
-        margin-right: 5%;
-        border: 0;
-        background: transparent;
-        cursor: pointer;
+    .topnav a.normal.active {
+        color: #fff;
+        background: rgba(255,255,255,0.2);
+        font-weight: 600;
     }
-
-    .topnav button.icon .icon-wrap {
-        position: relative;
-        display: inline-block;
-        width: 1em;
-        height: 1em;
-    }
-
-    .topnav button.icon .icon-bars,
-    .topnav button.icon .icon-xmark {
-        position: absolute;
-        top: 0;
-        left: 0;
-        transition: opacity 0.25s ease, transform 0.25s ease;
-    }
-
-    .topnav button.icon .icon-bars  { opacity: 1; transform: rotate(0deg); }
-    .topnav button.icon .icon-xmark { opacity: 0; transform: rotate(-90deg); }
-
-    .topnav button.icon.active .icon-bars  { opacity: 0; transform: rotate(90deg); }
-    .topnav button.icon.active .icon-xmark { opacity: 1; transform: rotate(0deg); }
 
     .topnav a.right {
         color: white;
@@ -315,8 +311,9 @@
         box-shadow: none;
         color: #FF5F05;
     }
+}
 
-    .topnav a.normal.active {
-        color: #FF5F05;
-    }
+@media screen and (max-width: 380px) {
+    .topnav .topnav-brand { margin-left: 16px; }
+    .topnav-brand-affiliation { font-size: 11px; }
 }

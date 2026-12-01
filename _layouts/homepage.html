@@ -62,49 +62,49 @@
         <div class="social-icons academic-links" aria-label="Academic profiles">
         {% if site.google_scholar %}
         <a title="Google Scholar" aria-label="Google Scholar" href="{{ site.google_scholar }}" target="_blank" rel="noopener">
-          <i class="ai ai-google-scholar" aria-hidden="true"></i><span class="academic-label">GS</span>
+          <i class="ai ai-google-scholar" aria-hidden="true"></i><span class="profile-link-label"><span class="i18n-zh">谷歌学术</span><span class="i18n-en">Scholar</span></span>
         </a>  
         {% endif %}
 
         {% if site.orcid %}
         <a title="ORCID" aria-label="ORCID" href="{{ site.orcid }}" target="_blank" rel="noopener">
-          <i class="fab fa-orcid" aria-hidden="true"></i><span class="academic-label">ID</span>
+          <i class="fab fa-orcid" aria-hidden="true"></i><span class="profile-link-label">ORCID</span>
         </a>
         {% endif %}
 
         {% if site.scopus %}
         <a title="Scopus" aria-label="Scopus" href="{{ site.scopus }}" target="_blank" rel="noopener">
-          <span class="profile-icon scopus-icon" aria-hidden="true">SC</span>
+          <span class="profile-icon scopus-icon" aria-hidden="true">SC</span><span class="profile-link-label">Scopus</span>
         </a>
         {% endif %}
 
         {% if site.web_of_science %}
         <a title="Web of Science" aria-label="Web of Science" href="{{ site.web_of_science }}" target="_blank" rel="noopener">
-          <img class="profile-icon wos-icon" src="{{ '/assets/img/profiles/web-of-science.png' | relative_url }}" alt="" />
+          <img class="profile-icon wos-icon" src="{{ '/assets/img/profiles/web-of-science.png' | relative_url }}" alt="" /><span class="profile-link-label">WoS</span>
         </a>
         {% endif %}
 
         {% if site.researchgate %}
         <a title="ResearchGate" aria-label="ResearchGate" href="{{ site.researchgate }}" target="_blank" rel="noopener">
-          <i class="ai ai-researchgate" aria-hidden="true"></i><span class="academic-label">RG</span>
+          <i class="ai ai-researchgate" aria-hidden="true"></i><span class="profile-link-label">RG</span>
         </a>
         {% endif %}
 
         {% if site.faculty_profile %}
-        <a title="扬州大学教师主页" aria-label="扬州大学教师主页" href="{{ site.faculty_profile }}" target="_blank" rel="noopener">
-          <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+        <a title="扬州大学教师主页 / Faculty profile" aria-label="扬州大学教师主页 / Faculty profile" href="{{ site.faculty_profile }}" target="_blank" rel="noopener">
+          <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i><span class="profile-link-label"><span class="i18n-zh">教师主页</span><span class="i18n-en">Faculty</span></span>
         </a>
         {% endif %}
 
         {% if site.personal_link %}
-        <a title="个人网站" aria-label="个人网站" href="{{ site.personal_link }}" target="_blank" rel="noopener">
-          <i class="fa-solid fa-globe" aria-hidden="true"></i><span class="academic-label">Web</span>
+        <a title="个人网站 / Personal website" aria-label="个人网站 / Personal website" href="{{ site.personal_link }}" target="_blank" rel="noopener">
+          <i class="fa-solid fa-house" aria-hidden="true"></i><span class="profile-link-label"><span class="i18n-zh">个人网站</span><span class="i18n-en">Website</span></span>
         </a>
         {% endif %}
 
         {% if site.github_link %}
         <a title="GitHub" aria-label="GitHub" href="{{ site.github_link }}" target="_blank" rel="noopener">
-          <i class="fab fa-github" aria-hidden="true"></i><span class="academic-label">GH</span>
+          <i class="fab fa-github" aria-hidden="true"></i><span class="profile-link-label">GitHub</span>
         </a>
         {% endif %}
 
