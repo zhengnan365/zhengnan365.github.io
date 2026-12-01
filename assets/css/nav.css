@@ -196,7 +196,7 @@
     }
 
     .topnav {
-        transition: background-color 0.22s ease, box-shadow 0.22s ease;
+        transition: background-color 0s, box-shadow 0.22s ease;
     }
 
     .topnav .topnav-brand,
@@ -208,6 +208,7 @@
         background-color: transparent;
         box-shadow: none;
         pointer-events: none;
+        transition: background-color 0s 0.22s, box-shadow 0.22s ease;
     }
 
     .topnav.mobile-header-hidden .topnav-brand,
@@ -341,6 +342,7 @@
 
 @media (prefers-reduced-motion: reduce) {
     .topnav,
+    .topnav.mobile-header-hidden,
     .topnav .topnav-brand,
     .topnav-controls,
     .topnav #myLinks {
