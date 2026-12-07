@@ -1,11 +1,13 @@
 main:
-- id: https://openalex.org/W7235718723
-  stable_id: 10.1016/j.applthermaleng.2026.134090
-  doi: https://doi.org/10.1016/j.applthermaleng.2026.134090
-  title: A PID-MPC based dual-loop control for pressure-stable load regulation of
-    a sCO2 recompression Brayton cycle with reheating
-  authors: Song Xie, Nan Zheng*, Yifan Zhang, Jinjia Wei
-  display_authors: Song Xie, <strong>Nan Zheng</strong>*, Yifan Zhang, Jinjia Wei
+- id: https://openalex.org/W7242607053
+  stable_id: 10.1016/j.applthermaleng.2026.134157
+  doi: https://doi.org/10.1016/j.applthermaleng.2026.134157
+  title: Comprehensive performance evaluation of a novel compressed air energy storage
+    system integrating solar-driven methane steam reforming and solid oxide fuel cells
+  authors: Weiwei Wang, Xingqi Ding*, Jiahao Wang, Qing Li, Yunqi Li, Nan Zheng, Liqiang
+    Duan, Umberto Desideri
+  display_authors: Weiwei Wang, Xingqi Ding*, Jiahao Wang, Qing Li, Yunqi Li, <strong>Nan
+    Zheng</strong>, Liqiang Duan, Umberto Desideri
   has_corresponding_author: true
   venue: Applied Thermal Engineering
   issn_l: 1359-4311
@@ -13,14 +15,14 @@ main:
   - 1359-4311
   - 1873-5606
   year: 2026
-  date: '2026-11-17'
+  date: '2026-12-04'
   type: article
-  volume: '310'
+  volume: '313'
   issue: null
-  first_page: '134090'
-  last_page: '134090'
-  url: https://doi.org/10.1016/j.applthermaleng.2026.134090
-  openalex_url: https://openalex.org/W7235718723
+  first_page: '134157'
+  last_page: '134157'
+  url: https://doi.org/10.1016/j.applthermaleng.2026.134157
+  openalex_url: https://openalex.org/W7242607053
   citation_count: 0
   citation_source: OpenAlex
   metrics:
@@ -34,10 +36,11 @@ main:
     source_url: https://www.sci365.cn/journals/applied-thermal-engineering-13594311/
     cas_label_zh: 中科院 2区 TOP
     cas_label_en: CAS Zone 2 TOP
-  citation_gbt7714: 'Song Xie, Nan Zheng, Yifan Zhang, Jinjia Wei. A PID-MPC based
-    dual-loop control for pressure-stable load regulation of a sCO2 recompression
-    Brayton cycle with reheating[J]. Applied Thermal Engineering, 2026, 310: 134090.
-    DOI: 10.1016/j.applthermaleng.2026.134090.'
+  citation_gbt7714: 'Weiwei Wang, Xingqi Ding, Jiahao Wang, Qing Li, Yunqi Li, Nan
+    Zheng, Liqiang Duan, Umberto Desideri. Comprehensive performance evaluation of
+    a novel compressed air energy storage system integrating solar-driven methane
+    steam reforming and solid oxide fuel cells[J]. Applied Thermal Engineering, 2026,
+    313: 134157. DOI: 10.1016/j.applthermaleng.2026.134157.'
   conference: Applied Thermal Engineering
   conference_short: ATE
   pdf: null
@@ -157,7 +160,7 @@ main:
   last_page: '131414'
   url: https://doi.org/10.1016/j.applthermaleng.2026.131414
   openalex_url: https://openalex.org/W7160771008
-  citation_count: 0
+  citation_count: 1
   citation_source: OpenAlex
   metrics:
     journal: Applied Thermal Engineering
@@ -299,7 +302,7 @@ main:
   last_page: '129518'
   url: https://doi.org/10.1016/j.applthermaleng.2025.129518
   openalex_url: https://openalex.org/W4417483727
-  citation_count: 1
+  citation_count: 2
   citation_source: OpenAlex
   metrics:
     journal: Applied Thermal Engineering
@@ -593,7 +596,7 @@ main:
   - 2095-0640
   year: 2025
   date: '2025-06-04'
-  type: article
+  type: review
   volume: '68'
   issue: '9'
   first_page: '1900103'
@@ -685,7 +688,7 @@ main:
   - 2214-9937
   year: 2025
   date: '2025-05-06'
-  type: article
+  type: review
   volume: '45'
   issue: null
   first_page: e01440
@@ -769,7 +772,7 @@ main:
   last_page: '123001'
   url: https://doi.org/10.1016/j.renene.2025.123001
   openalex_url: https://openalex.org/W4409003416
-  citation_count: 14
+  citation_count: 15
   citation_source: OpenAlex
   metrics:
     journal: Renewable Energy
@@ -814,7 +817,7 @@ main:
   last_page: '122881'
   url: https://doi.org/10.1016/j.renene.2025.122881
   openalex_url: https://openalex.org/W4408360984
-  citation_count: 13
+  citation_count: 14
   citation_source: OpenAlex
   metrics:
     journal: Renewable Energy
@@ -905,7 +908,7 @@ main:
   last_page: '115164'
   url: https://doi.org/10.1016/j.rser.2024.115164
   openalex_url: https://openalex.org/W4405322960
-  citation_count: 51
+  citation_count: 52
   citation_source: OpenAlex
   metrics:
     journal: Renewable and Sustainable Energy Reviews
@@ -997,7 +1000,7 @@ main:
   last_page: '132581'
   url: https://doi.org/10.1016/j.energy.2024.132581
   openalex_url: https://openalex.org/W4400943708
-  citation_count: 20
+  citation_count: 21
   citation_source: OpenAlex
   metrics:
     journal: Energy
@@ -1134,7 +1137,7 @@ main:
   last_page: '118262'
   url: https://doi.org/10.1016/j.enconman.2024.118262
   openalex_url: https://openalex.org/W4392505097
-  citation_count: 67
+  citation_count: 69
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
@@ -1178,7 +1181,7 @@ main:
   last_page: '130845'
   url: https://doi.org/10.1016/j.energy.2024.130845
   openalex_url: https://openalex.org/W4392363190
-  citation_count: 32
+  citation_count: 33
   citation_source: OpenAlex
   metrics:
     journal: Energy
@@ -1484,7 +1487,7 @@ main:
   last_page: '117429'
   url: https://doi.org/10.1016/j.enconman.2023.117429
   openalex_url: https://openalex.org/W4385247649
-  citation_count: 41
+  citation_count: 42
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
@@ -1570,7 +1573,7 @@ main:
   last_page: '127498'
   url: https://doi.org/10.1016/j.energy.2023.127498
   openalex_url: https://openalex.org/W4365446266
-  citation_count: 36
+  citation_count: 38
   citation_source: OpenAlex
   metrics:
     journal: Energy
@@ -1725,7 +1728,7 @@ main:
   last_page: '126343'
   url: https://doi.org/10.1016/j.energy.2022.126343
   openalex_url: https://openalex.org/W4311091822
-  citation_count: 75
+  citation_count: 76
   citation_source: OpenAlex
   metrics:
     journal: Energy
@@ -1771,7 +1774,7 @@ main:
   last_page: '120400'
   url: https://doi.org/10.1016/j.apenergy.2022.120400
   openalex_url: https://openalex.org/W4310179087
-  citation_count: 123
+  citation_count: 124
   citation_source: OpenAlex
   metrics:
     journal: Applied Energy
@@ -1861,7 +1864,7 @@ main:
   last_page: '1588'
   url: https://doi.org/10.1016/j.renene.2022.10.092
   openalex_url: https://openalex.org/W4307288859
-  citation_count: 39
+  citation_count: 40
   citation_source: OpenAlex
   metrics:
     journal: Renewable Energy
@@ -1885,8 +1888,8 @@ main:
 - id: https://openalex.org/W4304759257
   stable_id: 10.1016/j.energy.2022.125725
   doi: https://doi.org/10.1016/j.energy.2022.125725
-  title: A New Sweeping Gas Strategy of a Reversible Solid Oxide Cell System for Efficient
-    H2 Production and Power Generation During Dynamic Operation
+  title: Dynamic simulation of a reversible solid oxide cell system for efficient
+    H2 production and power generation
   authors: Yi Fei Sun, Qian Tang, Jingdong Zhu, Nan Zheng, Yu Han, Gang Xiao, Meng
     Ni, Haoran Xu*
   display_authors: Yi Fei Sun, Qian Tang, Jingdong Zhu, <strong>Nan Zheng</strong>,
@@ -1906,7 +1909,7 @@ main:
   last_page: '125725'
   url: https://doi.org/10.1016/j.energy.2022.125725
   openalex_url: https://openalex.org/W4304759257
-  citation_count: 35
+  citation_count: 36
   citation_source: OpenAlex
   metrics:
     journal: Energy
@@ -1920,9 +1923,9 @@ main:
     cas_label_zh: 中科院 1区 TOP
     cas_label_en: CAS Zone 1 TOP
   citation_gbt7714: 'Yi Fei Sun, Qian Tang, Jingdong Zhu, Nan Zheng, Yu Han, Gang
-    Xiao, Meng Ni, Haoran Xu. A New Sweeping Gas Strategy of a Reversible Solid Oxide
-    Cell System for Efficient H2 Production and Power Generation During Dynamic Operation[J].
-    Energy, 2022, 263: 125725. DOI: 10.1016/j.energy.2022.125725.'
+    Xiao, Meng Ni, Haoran Xu. Dynamic simulation of a reversible solid oxide cell
+    system for efficient H2 production and power generation[J]. Energy, 2022, 263:
+    125725. DOI: 10.1016/j.energy.2022.125725.'
   conference: Energy
   conference_short: Energy
   pdf: null
@@ -1950,7 +1953,7 @@ main:
   last_page: '116310'
   url: https://doi.org/10.1016/j.enconman.2022.116310
   openalex_url: https://openalex.org/W4303579765
-  citation_count: 35
+  citation_count: 37
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
@@ -2168,7 +2171,7 @@ main:
   last_page: '115770'
   url: https://doi.org/10.1016/j.enconman.2022.115770
   openalex_url: https://openalex.org/W4281260063
-  citation_count: 58
+  citation_count: 60
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
@@ -2189,6 +2192,49 @@ main:
   conference_short: ECM
   pdf: null
   open_access: false
+- id: https://openalex.org/W4225633053
+  stable_id: 10.1016/j.energy.2022.124072
+  doi: https://doi.org/10.1016/j.energy.2022.124072
+  title: Numerical investigation of the benefits of serrated Gurney flaps on an axial
+    flow fan
+  authors: Xuemin Ye*, Nan Zheng, Jiami Hu, Chunxi Li, Zhanpu Xue
+  display_authors: Xuemin Ye*, <strong>Nan Zheng</strong>, Jiami Hu, Chunxi Li, Zhanpu
+    Xue
+  has_corresponding_author: true
+  venue: Energy
+  issn_l: 0360-5442
+  issns:
+  - 0360-5442
+  - 1873-6785
+  year: 2022
+  date: '2022-04-25'
+  type: article
+  volume: '252'
+  issue: null
+  first_page: '124072'
+  last_page: '124072'
+  url: https://doi.org/10.1016/j.energy.2022.124072
+  openalex_url: https://openalex.org/W4225633053
+  citation_count: 32
+  citation_source: OpenAlex
+  metrics:
+    journal: Energy
+    metric_year: 2025
+    impact_factor: 10.1
+    cas_edition: 2025
+    cas_zone: 1
+    cas_top: true
+    jcr_quartile: Q1
+    source_url: https://www.sci365.cn/journals/energy-03605442/
+    cas_label_zh: 中科院 1区 TOP
+    cas_label_en: CAS Zone 1 TOP
+  citation_gbt7714: 'Xuemin Ye, Nan Zheng, Jiami Hu, Chunxi Li, Zhanpu Xue. Numerical
+    investigation of the benefits of serrated Gurney flaps on an axial flow fan[J].
+    Energy, 2022, 252: 124072. DOI: 10.1016/j.energy.2022.124072.'
+  conference: Energy
+  conference_short: Energy
+  pdf: null
+  open_access: true
 - id: https://openalex.org/W4220687639
   stable_id: 10.1016/j.enconman.2022.115560
   doi: https://doi.org/10.1016/j.enconman.2022.115560
@@ -2213,7 +2259,7 @@ main:
   last_page: '115560'
   url: https://doi.org/10.1016/j.enconman.2022.115560
   openalex_url: https://openalex.org/W4220687639
-  citation_count: 39
+  citation_count: 40
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
@@ -2234,47 +2280,4 @@ main:
   conference: Energy Conversion and Management
   conference_short: ECM
   pdf: https://www.sciencedirect.com/science/article/pii/S0196890422003569
-  open_access: true
-- id: https://openalex.org/W4225633053
-  stable_id: 10.1016/j.energy.2022.124072
-  doi: https://doi.org/10.1016/j.energy.2022.124072
-  title: Numerical Investigation of the Benefits of Serrated Gurney Flaps on an Axial
-    Flow Fan
-  authors: Xuemin Ye*, Nan Zheng, Jiami Hu, Chunxi Li, Zhanpu Xue
-  display_authors: Xuemin Ye*, <strong>Nan Zheng</strong>, Jiami Hu, Chunxi Li, Zhanpu
-    Xue
-  has_corresponding_author: true
-  venue: Energy
-  issn_l: 0360-5442
-  issns:
-  - 0360-5442
-  - 1873-6785
-  year: 2021
-  date: '2021-01-01'
-  type: article
-  volume: '252'
-  issue: null
-  first_page: '124072'
-  last_page: '124072'
-  url: https://doi.org/10.1016/j.energy.2022.124072
-  openalex_url: https://openalex.org/W4225633053
-  citation_count: 32
-  citation_source: OpenAlex
-  metrics:
-    journal: Energy
-    metric_year: 2025
-    impact_factor: 10.1
-    cas_edition: 2025
-    cas_zone: 1
-    cas_top: true
-    jcr_quartile: Q1
-    source_url: https://www.sci365.cn/journals/energy-03605442/
-    cas_label_zh: 中科院 1区 TOP
-    cas_label_en: CAS Zone 1 TOP
-  citation_gbt7714: 'Xuemin Ye, Nan Zheng, Jiami Hu, Chunxi Li, Zhanpu Xue. Numerical
-    Investigation of the Benefits of Serrated Gurney Flaps on an Axial Flow Fan[J].
-    Energy, 2021, 252: 124072. DOI: 10.1016/j.energy.2022.124072.'
-  conference: Energy
-  conference_short: Energy
-  pdf: null
   open_access: true
