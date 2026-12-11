@@ -650,7 +650,7 @@ main:
   last_page: '136547'
   url: https://doi.org/10.1016/j.energy.2025.136547
   openalex_url: https://openalex.org/W4410291883
-  citation_count: 28
+  citation_count: 27
   citation_source: OpenAlex
   metrics:
     journal: Energy
@@ -695,7 +695,7 @@ main:
   last_page: e01440
   url: https://doi.org/10.1016/j.susmat.2025.e01440
   openalex_url: https://openalex.org/W4410113824
-  citation_count: 36
+  citation_count: 34
   citation_source: OpenAlex
   metrics: null
   citation_gbt7714: 'Yunxiu Ren, Fei Jin, Laishun Yang, Qiang Zhang, Nan Zheng, Chao
@@ -1044,7 +1044,7 @@ main:
   last_page: '123938'
   url: https://doi.org/10.1016/j.apenergy.2024.123938
   openalex_url: https://openalex.org/W4400948352
-  citation_count: 20
+  citation_count: 19
   citation_source: OpenAlex
   metrics:
     journal: Applied Energy
@@ -1312,7 +1312,7 @@ main:
   last_page: '129306'
   url: https://doi.org/10.1016/j.energy.2023.129306
   openalex_url: https://openalex.org/W4387456712
-  citation_count: 18
+  citation_count: 17
   citation_source: OpenAlex
   metrics:
     journal: Energy
@@ -1398,7 +1398,7 @@ main:
   last_page: '117573'
   url: https://doi.org/10.1016/j.enconman.2023.117573
   openalex_url: https://openalex.org/W4386364806
-  citation_count: 19
+  citation_count: 18
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
@@ -1443,7 +1443,7 @@ main:
   last_page: '117496'
   url: https://doi.org/10.1016/j.enconman.2023.117496
   openalex_url: https://openalex.org/W4385621180
-  citation_count: 30
+  citation_count: 31
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
@@ -1639,39 +1639,6 @@ main:
   pdf: null
   open_access: false
 - id: https://openalex.org/W4384571970
-  stable_id: 10.2139/ssrn.4512906
-  doi: https://doi.org/10.2139/ssrn.4512906
-  title: Thermodynamic Performance Evaluation of a Novel Solar-Assisted Multi-Generation
-    System Driven by Ammonia-Fueled Sofc with Anode Outlet Gas Recirculation
-  authors: Luyao Liu, Liqiang Duan*, Nan Zheng, Qiushi Wang, Maotong Zhang, Dong Xue
-  display_authors: Luyao Liu, Liqiang Duan*, <strong>Nan Zheng</strong>, Qiushi Wang,
-    Maotong Zhang, Dong Xue
-  has_corresponding_author: true
-  venue: SSRN Electronic Journal
-  issn_l: 1556-5068
-  issns:
-  - 1556-5068
-  year: 2023
-  date: '2023-01-01'
-  type: preprint
-  volume: null
-  issue: null
-  first_page: null
-  last_page: null
-  url: https://doi.org/10.2139/ssrn.4512906
-  openalex_url: https://openalex.org/W4384571970
-  citation_count: 0
-  citation_source: OpenAlex
-  metrics: null
-  citation_gbt7714: 'Luyao Liu, Liqiang Duan, Nan Zheng, Qiushi Wang, Maotong Zhang,
-    Dong Xue. Thermodynamic Performance Evaluation of a Novel Solar-Assisted Multi-Generation
-    System Driven by Ammonia-Fueled Sofc with Anode Outlet Gas Recirculation[C]. SSRN
-    Electronic Journal, 2023. DOI: 10.2139/ssrn.4512906.'
-  conference: SSRN Electronic Journal
-  conference_short: Preprint
-  pdf: null
-  open_access: true
-- id: https://openalex.org/W4385845191
   stable_id: 10.2139/ssrn.4541356
   doi: https://doi.org/10.2139/ssrn.4541356
   title: Thermodynamic Performance Evaluation of a Novel Solar-Assisted Multi-Generation
@@ -1692,7 +1659,7 @@ main:
   first_page: null
   last_page: null
   url: https://doi.org/10.2139/ssrn.4541356
-  openalex_url: https://openalex.org/W4385845191
+  openalex_url: https://openalex.org/W4384571970
   citation_count: 0
   citation_source: OpenAlex
   metrics: null
@@ -1774,7 +1741,7 @@ main:
   last_page: '120400'
   url: https://doi.org/10.1016/j.apenergy.2022.120400
   openalex_url: https://openalex.org/W4310179087
-  citation_count: 124
+  citation_count: 125
   citation_source: OpenAlex
   metrics:
     journal: Applied Energy
@@ -1819,7 +1786,7 @@ main:
   last_page: '119648'
   url: https://doi.org/10.1016/j.applthermaleng.2022.119648
   openalex_url: https://openalex.org/W4309487580
-  citation_count: 43
+  citation_count: 44
   citation_source: OpenAlex
   metrics:
     journal: Applied Thermal Engineering
@@ -1864,7 +1831,7 @@ main:
   last_page: '1588'
   url: https://doi.org/10.1016/j.renene.2022.10.092
   openalex_url: https://openalex.org/W4307288859
-  citation_count: 40
+  citation_count: 41
   citation_source: OpenAlex
   metrics:
     journal: Renewable Energy
@@ -2171,7 +2138,7 @@ main:
   last_page: '115770'
   url: https://doi.org/10.1016/j.enconman.2022.115770
   openalex_url: https://openalex.org/W4281260063
-  citation_count: 60
+  citation_count: 61
   citation_source: OpenAlex
   metrics:
     journal: Energy Conversion and Management
