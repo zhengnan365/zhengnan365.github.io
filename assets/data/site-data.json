@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:34:41+00:00",
+  "generated_at": "2026-12-14T17:25:39+00:00",
   "source": "OpenAlex",
   "author_id": "A5001145059",
   "orcid": "0000-0002-2066-1506",
@@ -404,7 +404,7 @@
       "last_page": "137093",
       "url": "https://doi.org/10.1016/j.fuel.2025.137093",
       "openalex_url": "https://openalex.org/W4414982195",
-      "citation_count": 9,
+      "citation_count": 10,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Fuel",
@@ -790,6 +790,37 @@
       "conference_short": "RE",
       "pdf": null,
       "open_access": false
+    },
+    {
+      "id": "https://openalex.org/W4411684601",
+      "stable_id": "10.2139/ssrn.5358586",
+      "doi": "https://doi.org/10.2139/ssrn.5358586",
+      "title": "Synthesis and Thermal Properties of Peg8000-Cacl2-Sebs/Eg as Novel Flexible Composite Phase Change Materials for Thermal Energy Storage",
+      "authors": "Yunxiu Ren, Yi‐Ting Fang, Nan Zheng, Kangqun Yang, Liangyu Wu, Xiangdong Liu*",
+      "display_authors": "Yunxiu Ren, Yi‐Ting Fang, <strong>Nan Zheng</strong>, Kangqun Yang, Liangyu Wu, Xiangdong Liu*",
+      "has_corresponding_author": true,
+      "venue": "SSRN Electronic Journal",
+      "issn_l": "1556-5068",
+      "issns": [
+        "1556-5068"
+      ],
+      "year": 2025,
+      "date": "2025-01-01",
+      "type": "preprint",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "url": "https://doi.org/10.2139/ssrn.5358586",
+      "openalex_url": "https://openalex.org/W4411684601",
+      "citation_count": 0,
+      "citation_source": "OpenAlex",
+      "metrics": null,
+      "citation_gbt7714": "Yunxiu Ren, Yi‐Ting Fang, Nan Zheng, Kangqun Yang, Liangyu Wu, Xiangdong Liu. Synthesis and Thermal Properties of Peg8000-Cacl2-Sebs/Eg as Novel Flexible Composite Phase Change Materials for Thermal Energy Storage[C]. SSRN Electronic Journal, 2025. DOI: 10.2139/ssrn.5358586.",
+      "conference": "SSRN Electronic Journal",
+      "conference_short": "Preprint",
+      "pdf": null,
+      "open_access": true
     },
     {
       "id": "https://openalex.org/W4405432292",
