@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:25:39+00:00",
+  "generated_at": "2026-12-21T08:54:31+00:00",
   "source": "OpenAlex",
   "author_id": "A5001145059",
   "orcid": "0000-0002-2066-1506",
@@ -156,7 +156,7 @@
       "last_page": "131414",
       "url": "https://doi.org/10.1016/j.applthermaleng.2026.131414",
       "openalex_url": "https://openalex.org/W7160771008",
-      "citation_count": 1,
+      "citation_count": 2,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Applied Thermal Engineering",
@@ -567,7 +567,7 @@
       "last_page": null,
       "url": "https://doi.org/10.1007/s11431-024-2818-y",
       "openalex_url": "https://openalex.org/W4411045743",
-      "citation_count": 9,
+      "citation_count": 10,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Science China Technological Sciences",
@@ -610,7 +610,7 @@
       "last_page": "136547",
       "url": "https://doi.org/10.1016/j.energy.2025.136547",
       "openalex_url": "https://openalex.org/W4410291883",
-      "citation_count": 27,
+      "citation_count": 28,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy",
@@ -685,7 +685,7 @@
       "last_page": "935",
       "url": "https://doi.org/10.1007/s11630-025-2118-1",
       "openalex_url": "https://openalex.org/W4409376242",
-      "citation_count": 7,
+      "citation_count": 8,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Journal of Thermal Science",
@@ -978,7 +978,7 @@
       "last_page": "132581",
       "url": "https://doi.org/10.1016/j.energy.2024.132581",
       "openalex_url": "https://openalex.org/W4400943708",
-      "citation_count": 21,
+      "citation_count": 22,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy",
@@ -1066,7 +1066,7 @@
       "last_page": "123249",
       "url": "https://doi.org/10.1016/j.apenergy.2024.123249",
       "openalex_url": "https://openalex.org/W4394945506",
-      "citation_count": 27,
+      "citation_count": 28,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Applied Energy",
@@ -1111,7 +1111,7 @@
       "last_page": "118262",
       "url": "https://doi.org/10.1016/j.enconman.2024.118262",
       "openalex_url": "https://openalex.org/W4392505097",
-      "citation_count": 69,
+      "citation_count": 71,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy Conversion and Management",
@@ -1369,7 +1369,7 @@
       "last_page": "117573",
       "url": "https://doi.org/10.1016/j.enconman.2023.117573",
       "openalex_url": "https://openalex.org/W4386364806",
-      "citation_count": 18,
+      "citation_count": 19,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy Conversion and Management",
@@ -1412,7 +1412,7 @@
       "last_page": "117496",
       "url": "https://doi.org/10.1016/j.enconman.2023.117496",
       "openalex_url": "https://openalex.org/W4385621180",
-      "citation_count": 31,
+      "citation_count": 32,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy Conversion and Management",
@@ -1658,7 +1658,7 @@
       "last_page": "126343",
       "url": "https://doi.org/10.1016/j.energy.2022.126343",
       "openalex_url": "https://openalex.org/W4311091822",
-      "citation_count": 76,
+      "citation_count": 77,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy",
@@ -1701,7 +1701,7 @@
       "last_page": "120400",
       "url": "https://doi.org/10.1016/j.apenergy.2022.120400",
       "openalex_url": "https://openalex.org/W4310179087",
-      "citation_count": 125,
+      "citation_count": 127,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Applied Energy",
@@ -1746,7 +1746,7 @@
       "last_page": "119648",
       "url": "https://doi.org/10.1016/j.applthermaleng.2022.119648",
       "openalex_url": "https://openalex.org/W4309487580",
-      "citation_count": 44,
+      "citation_count": 45,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Applied Thermal Engineering",
@@ -1789,7 +1789,7 @@
       "last_page": "1588",
       "url": "https://doi.org/10.1016/j.renene.2022.10.092",
       "openalex_url": "https://openalex.org/W4307288859",
-      "citation_count": 41,
+      "citation_count": 42,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Renewable Energy",
@@ -1918,7 +1918,7 @@
       "last_page": "125574",
       "url": "https://doi.org/10.1016/j.energy.2022.125574",
       "openalex_url": "https://openalex.org/W4297473260",
-      "citation_count": 71,
+      "citation_count": 72,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy",
@@ -2021,7 +2021,7 @@
       "citation_gbt7714": "Yi Fei Sun, Wenjin Zheng, Shiyu Ji, Anwei Sun, Wei Shuai, Nan Zheng, Yu Han, Gang Xiao, Meng Ni, Haoran Xu. Dynamic behavior of high-temperature CO2/H2O co-electrolysis coupled with real fluctuating renewable power[J]. Sustainable Energy Technologies and Assessments, 2022, 52: 102344. DOI: 10.1016/j.seta.2022.102344.",
       "conference": "Sustainable Energy Technologies and Assessments",
       "conference_short": "SETA",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S2213138822003964",
+      "pdf": null,
       "open_access": true
     },
     {
@@ -2090,7 +2090,7 @@
       "last_page": "115770",
       "url": "https://doi.org/10.1016/j.enconman.2022.115770",
       "openalex_url": "https://openalex.org/W4281260063",
-      "citation_count": 61,
+      "citation_count": 62,
       "citation_source": "OpenAlex",
       "metrics": {
         "journal": "Energy Conversion and Management",
@@ -2193,7 +2193,7 @@
       "citation_gbt7714": "Yi Fei Sun, Jiong Yuan Lu, Qiuhua Liu, Wei Shuai, Anwei Sun, Nan Zheng, Yu Han, Gang Xiao, Jin Xuan, Meng Ni, Haoran Xu. Multi-objective optimizations of solid oxide co-electrolysis with intermittent renewable power supply via multi-physics simulation and deep learning strategy[J]. Energy Conversion and Management, 2022, 258: 115560. DOI: 10.1016/j.enconman.2022.115560.",
       "conference": "Energy Conversion and Management",
       "conference_short": "ECM",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S0196890422003569",
+      "pdf": null,
       "open_access": true
     }
   ]
