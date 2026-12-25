@@ -1,5 +1,17 @@
 <section id="teaching">
   <h2><span class="i18n-zh">教学</span><span class="i18n-en">Teaching</span></h2>
+  {% if site.data.teaching.reform_projects.size > 0 %}
+  <div class="teaching-semester">
+    <h3><span class="i18n-zh">教学改革项目</span><span class="i18n-en">Teaching Reform Projects</span></h3>
+    <ul>{% for project in site.data.teaching.reform_projects %}
+      <li>
+        <strong><span class="i18n-zh">{{ project.title_zh }}</span><span class="i18n-en">{{ project.title_en }}</span></strong><br>
+        <span class="i18n-zh">{{ project.year }} 年{{ project.program_zh }} · 项目编号：{{ project.number }} · {{ project.department_zh }} · 负责人：{{ project.leader_zh }}</span>
+        <span class="i18n-en">{{ project.program_en }}, {{ project.year }} · Project No. {{ project.number }} · {{ project.department_en }} · Project lead: {{ project.leader_en }}</span>
+      </li>
+    {% endfor %}</ul>
+  </div>
+  {% endif %}
   {% for semester in site.data.teaching.semesters %}
   <div class="teaching-semester">
     <h3><span class="i18n-zh">{{ semester.name_zh }}</span><span class="i18n-en">{{ semester.name_en }}</span></h3>

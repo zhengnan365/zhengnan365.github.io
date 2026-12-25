@@ -112,7 +112,20 @@ paragraphs:
 
 ### 教学：teaching.yml
 
+教学改革项目放在 `reform_projects` 中，页面显示在授课课程之前。只填写已确认的立项信息，不推断经费、起止时间或项目级别。
+
 ```yaml
+reform_projects:
+  - year: 2026
+    number: YZUJX2026—D12
+    title_zh: AI赋能智慧能源系统设计课程群虚实融合教学模式研究与实践
+    title_en: Research and Practice on an AI-Empowered Teaching Model Integrating Virtual and Physical Learning for the Smart Energy System Design Course Cluster
+    program_zh: 扬州大学教学改革研究课题
+    program_en: Yangzhou University Teaching Reform Research Project
+    department_zh: 电气与能源动力工程学院
+    department_en: College of Electrical, Energy and Power Engineering
+    leader_zh: 郑楠
+    leader_en: Nan Zheng
 semesters:
   - name_zh: 第五学期
     name_en: Semester 5
