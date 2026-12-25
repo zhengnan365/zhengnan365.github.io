@@ -1,6 +1,9 @@
-# 教学：reform_projects 为教学改革项目；semesters 为学期列表，每学期 courses 下维护课程。
+# 教学：依次维护教改项目、教学论文、教学获奖、主讲课程；空栏目自动隐藏。
 reform_projects:
   - year: 2026
+    period: 2026.12–2028.12
+    role_zh: 主持
+    role_en: Principal investigator
     number: YZUJX2026—D12
     title_zh: AI赋能智慧能源系统设计课程群虚实融合教学模式研究与实践
     title_en: Research and Practice on an AI-Empowered Teaching Model Integrating Virtual and Physical Learning for the Smart Energy System Design Course Cluster
@@ -10,20 +13,37 @@ reform_projects:
     department_en: College of Electrical, Energy and Power Engineering
     leader_zh: 郑楠
     leader_en: Nan Zheng
-semesters:
-  - name_zh: 第五学期
-    name_en: Semester 5
-    courses:
-      - name_zh: 计算机辅助设计
-        name_en: Computer-Aided Design
-      - name_zh: 综合能源高效利用技术
-        name_en: Efficient Utilization of Integrated Energy
-  - name_zh: 第六学期
-    name_en: Semester 6
-    courses:
-      - name_zh: 光伏系统设计
-        name_en: Photovoltaic System Design
-      - name_zh: 能源互联网技术与应用-人工智能+
-        name_en: "Energy Internet Technology and Applications: AI+"
-      - name_zh: 新能源综合项目创新实践
-        name_en: Innovative Practice in Integrated New Energy Projects
+# 题录由本人提供；保留作者顺序，不补写未提供的期号和 DOI。
+publications:
+  - authors: 郑楠, 祁浩天, 濮天梅, 任云秀, 张强, 李迺璐, 朱卫军
+    title_zh: 新能源科学与工程专业人才培养中的创新与探索
+    title_en: Innovation and Exploration in Talent Development for the New Energy Science and Engineering Major
+    journal_zh: 内燃机与配件
+    journal_en: Internal Combustion Engine & Parts
+    year: 2025
+    pages: 149–151
+  - authors: 郑楠, 徐成威, 任云秀, 李迺璐
+    title_zh: 能源动力专业三维融通教学模式探索
+    title_en: Exploring a Three-Dimensional Integrated Teaching Model for Energy and Power Programs
+    journal_zh: 中国电力教育
+    journal_en: China Electric Power Education
+    year: 2026
+    pages: 76–77
+awards:
+  - year: 2026
+    title_zh: 扬州大学教师教学创新大赛一等奖
+    title_en: First Prize, Yangzhou University Faculty Teaching Innovation Competition
+  - year: 2026
+    title_zh: 扬州大学新教师说课大赛一等奖
+    title_en: First Prize, Yangzhou University New Faculty Teaching Competition
+courses:
+  - name_zh: 计算机辅助设计
+    name_en: Computer-Aided Design
+  - name_zh: 综合能源高效利用技术
+    name_en: Efficient Utilization of Integrated Energy
+  - name_zh: 光伏系统设计
+    name_en: Photovoltaic System Design
+  - name_zh: 能源互联网技术与应用-人工智能+
+    name_en: "Energy Internet Technology and Applications: AI+"
+  - name_zh: 新能源综合项目创新实践
+    name_en: Innovative Practice in Integrated New Energy Projects

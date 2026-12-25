@@ -22,7 +22,7 @@
 | 期刊影响因子、分区、TOP | _data/journal_metrics.yml | 按 ISSN-L 维护指标 |
 | 专利 | _data/patents.yml | 修改标题、发明人、类型、状态、编号和日期 |
 | 个人荣誉 | _data/awards.yml | 按年份增加或调整奖项 |
-| 教学课程与教改项目 | _data/teaching.yml | reform_projects 维护教改项目；semesters 和 courses 维护课程 |
+| 教学：教改项目、教学论文、教学获奖、主讲课程 | _data/teaching.yml | 分别维护 reform_projects、publications、awards、courses；课程统一列出，不分学期 |
 | 人才培养 | _data/students.yml | 修改 competition_awards 和 students |
 | 开源软件 | _data/opensource.yml | 修改项目名称、链接和中英文介绍 |
 | 新闻动态 | _data/news.yml | 修改 date、text_zh、text_en；默认隐藏 |

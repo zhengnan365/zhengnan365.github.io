@@ -112,11 +112,19 @@ paragraphs:
 
 ### 教学：teaching.yml
 
-教学改革项目放在 `reform_projects` 中，页面显示在授课课程之前。只填写已确认的立项信息，不推断经费、起止时间或项目级别。
+教学栏目依次显示“教改项目、教学论文、教学获奖、主讲课程”四个子栏目，空栏目自动隐藏。
+
+- `reform_projects` 维护教改项目，`period` 和 `role_zh/role_en` 分别填写起止时间与承担角色。只填写已确认的信息，不推断经费或项目级别。
+- `publications` 维护教学论文，使用 `authors` 保留原始作者顺序，`title_zh/title_en`、`journal_zh/journal_en`、`year`、`pages` 分别记录标题、期刊、年份和页码；可选 `url` 保存原文链接，不补写未提供的期号和 DOI。英文标题为展示译文，作者姓名沿用原始中文题录。
+- `awards` 维护教学获奖；教学类奖项统一放在这里，其他荣誉仍放在 `awards.yml`，避免重复展示。
+- `courses` 统一维护主讲课程，不分学期。
 
 ```yaml
 reform_projects:
   - year: 2026
+    period: 2026.12–2028.12
+    role_zh: 主持
+    role_en: Principal investigator
     number: YZUJX2026—D12
     title_zh: AI赋能智慧能源系统设计课程群虚实融合教学模式研究与实践
     title_en: Research and Practice on an AI-Empowered Teaching Model Integrating Virtual and Physical Learning for the Smart Energy System Design Course Cluster
@@ -126,12 +134,21 @@ reform_projects:
     department_en: College of Electrical, Energy and Power Engineering
     leader_zh: 郑楠
     leader_en: Nan Zheng
-semesters:
-  - name_zh: 第五学期
-    name_en: Semester 5
-    courses:
-      - name_zh: 课程名称
-        name_en: Course title
+publications:
+  - authors: 郑楠, 徐成威, 任云秀, 李迺璐
+    title_zh: 能源动力专业三维融通教学模式探索
+    title_en: Exploring a Three-Dimensional Integrated Teaching Model for Energy and Power Programs
+    journal_zh: 中国电力教育
+    journal_en: China Electric Power Education
+    year: 2026
+    pages: 76–77
+awards:
+  - year: 2026
+    title_zh: 扬州大学教师教学创新大赛一等奖
+    title_en: First Prize, Yangzhou University Faculty Teaching Innovation Competition
+courses:
+  - name_zh: 课程名称
+    name_en: Course title
 ```
 
 ### 人才培养：students.yml
