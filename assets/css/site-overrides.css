@@ -116,6 +116,7 @@ header .profile-affiliations a:focus-visible autocolor { color: #069; }
 .timeline-item,
 .project { display: list-item; margin: 0 0 1rem; }
 .timeline-item h3,
+.timeline-item h4,
 .project h3 { display: inline; margin: 0; color: inherit; font-size: 1em; font-weight: 600; }
 .timeline-item p,
 .project p { display: inline; margin: 0 0 0 .35em; color: #666; font-size: 1em; }
@@ -193,11 +194,11 @@ html[data-theme="dark"] .project p { color: #b7bac3; }
 .software-list { padding-left: 1.25rem; }
 .software-list li { margin-bottom: .7rem; }
 .software-list a { font-weight: 700; margin-right: .55rem; }
-.teaching-group { margin-bottom: 1.5rem; }
-.teaching-group h3 { margin: 0 0 .5rem; font-size: 1.05em; }
 .teaching-group ol,
-.teaching-group ul { margin: 0; padding-left: 1.25rem; }
-.teaching-group li { margin-bottom: .3rem; font-size: 16px; }
+.teaching-group ul { margin: 0; padding-left: 1.65rem; }
+.teaching-group ul { list-style-type: circle; }
+.teaching-group ol { list-style-type: decimal; }
+.teaching-group li { margin: 0 0 .45rem; font-weight: 400; }
 .back-to-top {
   position: fixed;
   z-index: 998;

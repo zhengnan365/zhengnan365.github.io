@@ -1,20 +1,19 @@
 <section id="teaching">
   <h2><span class="i18n-zh">教学</span><span class="i18n-en">Teaching</span></h2>
   {% if site.data.teaching.reform_projects.size > 0 %}
-  <div id="teaching-projects" class="teaching-group">
-    <h3><span class="i18n-zh">教改项目</span><span class="i18n-en">Teaching Reform Projects</span></h3>
+  <div id="teaching-projects" class="student-subsection teaching-group">
+    <h3><span class="i18n-zh"><span class="student-subsection-dot" aria-hidden="true">●</span>教改项目</span><span class="i18n-en"><span class="student-subsection-dot" aria-hidden="true">●</span>Teaching Reform Projects</span></h3>
     <ul>{% for project in site.data.teaching.reform_projects %}
-      <li>
-        <strong><span class="i18n-zh">{{ project.title_zh }}</span><span class="i18n-en">{{ project.title_en }}</span></strong><br>
-        <span class="i18n-zh">{{ project.program_zh }} · {{ project.period }} · {{ project.role_zh }} · 项目编号：{{ project.number }} · {{ project.department_zh }} · 负责人：{{ project.leader_zh }}</span>
-        <span class="i18n-en">{{ project.program_en }} · {{ project.period }} · {{ project.role_en }} · Project No. {{ project.number }} · {{ project.department_en }} · Project lead: {{ project.leader_en }}</span>
+      <li class="timeline-item">
+        <h4><span class="i18n-zh">{{ project.program_zh }}：{{ project.title_zh }}</span><span class="i18n-en">{{ project.program_en }} — {{ project.title_en }}</span></h4>
+        <p><span class="i18n-zh">· {{ project.period }} · {{ project.role_zh }} · 项目编号：{{ project.number }} · {{ project.department_zh }} · 负责人：{{ project.leader_zh }}</span><span class="i18n-en">· {{ project.period }} · {{ project.role_en }} · Project No. {{ project.number }} · {{ project.department_en }} · Project lead: {{ project.leader_en }}</span></p>
       </li>
     {% endfor %}</ul>
   </div>
   {% endif %}
   {% if site.data.teaching.publications.size > 0 %}
-  <div id="teaching-publications" class="teaching-group">
-    <h3><span class="i18n-zh">教学论文</span><span class="i18n-en">Teaching Publications</span></h3>
+  <div id="teaching-publications" class="student-subsection teaching-group">
+    <h3><span class="i18n-zh"><span class="student-subsection-dot" aria-hidden="true">●</span>教学论文</span><span class="i18n-en"><span class="student-subsection-dot" aria-hidden="true">●</span>Teaching Publications</span></h3>
     <ol>{% for paper in site.data.teaching.publications %}
       <li>
         <span>{{ paper.authors | escape }}. </span><span class="i18n-zh">{{ paper.title_zh }}. {{ paper.journal_zh }}</span><span class="i18n-en">{{ paper.title_en }}. {{ paper.journal_en }}</span><span>, {{ paper.year }}: {{ paper.pages }}.</span>
@@ -24,16 +23,16 @@
   </div>
   {% endif %}
   {% if site.data.teaching.awards.size > 0 %}
-  <div id="teaching-awards" class="teaching-group">
-    <h3><span class="i18n-zh">教学获奖</span><span class="i18n-en">Teaching Awards</span></h3>
+  <div id="teaching-awards" class="student-subsection teaching-group">
+    <h3><span class="i18n-zh"><span class="student-subsection-dot" aria-hidden="true">●</span>教学获奖</span><span class="i18n-en"><span class="student-subsection-dot" aria-hidden="true">●</span>Teaching Awards</span></h3>
     <ul>{% for award in site.data.teaching.awards %}
       <li><span>{{ award.year }} · </span><span class="i18n-zh">{{ award.title_zh }}</span><span class="i18n-en">{{ award.title_en }}</span></li>
     {% endfor %}</ul>
   </div>
   {% endif %}
   {% if site.data.teaching.courses.size > 0 %}
-  <div id="teaching-courses" class="teaching-group">
-    <h3><span class="i18n-zh">主讲课程</span><span class="i18n-en">Courses Taught</span></h3>
+  <div id="teaching-courses" class="student-subsection teaching-group">
+    <h3><span class="i18n-zh"><span class="student-subsection-dot" aria-hidden="true">●</span>主讲课程</span><span class="i18n-en"><span class="student-subsection-dot" aria-hidden="true">●</span>Courses Taught</span></h3>
     <ul>{% for course in site.data.teaching.courses %}
       <li><span class="i18n-zh">{{ course.name_zh }}</span><span class="i18n-en">{{ course.name_en }}</span></li>
     {% endfor %}</ul>
