@@ -6,7 +6,7 @@
     <ul>{% for project in site.data.teaching.reform_projects %}
       <li class="timeline-item">
         <h4><span class="i18n-zh">{{ project.program_zh }}：{{ project.title_zh }}</span><span class="i18n-en">{{ project.program_en }} — {{ project.title_en }}</span></h4>
-        <p><span class="i18n-zh">· {{ project.period }} · {{ project.role_zh }} · 项目编号：{{ project.number }} · {{ project.department_zh }} · 负责人：{{ project.leader_zh }}</span><span class="i18n-en">· {{ project.period }} · {{ project.role_en }} · Project No. {{ project.number }} · {{ project.department_en }} · Project lead: {{ project.leader_en }}</span></p>
+        <p><span class="i18n-zh">· {{ project.period }} · {{ project.role_zh }}</span><span class="i18n-en">· {{ project.period }} · {{ project.role_en }}</span></p>
       </li>
     {% endfor %}</ul>
   </div>

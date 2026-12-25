@@ -51,8 +51,8 @@ students:
     achievements:
       - text_zh: 保研：河海大学
         text_en: Recommended for postgraduate study at Hohai University
-      - text_zh: 2025 国家级大学生创新训练计划（国家级大创）并结项
-        text_en: 2025 Completed the National College Students Innovation and Entrepreneurship Training Program
+      - text_zh: 2025 国家级大学生创新训练计划（国家级大创）
+        text_en: 2025 National College Students Innovation and Entrepreneurship Training Program
       - text_zh: 申请发明专利一项
         text_en: Filed one invention patent application
   - grade_zh: 2023级
