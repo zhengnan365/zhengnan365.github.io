@@ -180,6 +180,8 @@ students:
 
 新增学生时复制一个完整的 `students` 条目；新增成果时在该学生的 `achievements` 下追加一项。
 
+竞赛年份未确认时可省略 `year`，将已确认的届次和校赛、省赛等赛事全称写入 `title_zh/title_en`，不根据其他条目推断年份或赛事级别。
+
 ### 开源软件：opensource.yml
 
 ```yaml
