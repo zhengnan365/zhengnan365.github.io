@@ -25,20 +25,23 @@ competition_awards:
     count: 2
     students_zh: 姜欣蕊、窦月华
     students_en: Jiang Xinrui, Dou Yuehua
+  # 校赛全称据本人提供的截图，2026 年由本人确认。
+  - year: 2026
+    title_zh: 第十四届“挑战杯”扬州大学大学生课外学术科技作品竞赛一等奖
+    title_en: First Prize, 14th Challenge Cup Extracurricular Academic and Technological Works Competition for Yangzhou University Students
+    students_zh: 英笑
+    students_en: Ying Xiao
+  - year: 2026
+    title_zh: 第十四届“挑战杯”扬州大学大学生课外学术科技作品竞赛三等奖
+    title_en: Third Prize, 14th Challenge Cup Extracurricular Academic and Technological Works Competition for Yangzhou University Students
+    students_zh: 陈加宏
+    students_en: Chen Jiahong
+
   - year: 2025
     title_zh: 中国研究生能源装备创新设计大赛三等奖
     title_en: Third Prize, China Graduate Energy Equipment Innovation Design Competition
     students_zh: 陈功
     students_en: Chen Gong
-  # 校赛全称据本人提供的截图；年份未提供，仅记录第十四届。
-  - title_zh: 第十四届“挑战杯”扬州大学大学生课外学术科技作品竞赛一等奖
-    title_en: First Prize, 14th Challenge Cup Extracurricular Academic and Technological Works Competition for Yangzhou University Students
-    students_zh: 英笑
-    students_en: Ying Xiao
-  - title_zh: 第十四届“挑战杯”扬州大学大学生课外学术科技作品竞赛三等奖
-    title_en: Third Prize, 14th Challenge Cup Extracurricular Academic and Technological Works Competition for Yangzhou University Students
-    students_zh: 陈加宏
-    students_en: Chen Jiahong
 
 students:
   - grade_zh: 2024级
