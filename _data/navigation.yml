@@ -35,8 +35,8 @@ main:
   - key: awards
     template: awards
     enabled: true
-    title_zh: 获奖
-    title_en: Awards
+    title_zh: 奖励与荣誉
+    title_en: Awards and Honors
     url: "#awards"
   - key: teaching
     template: teaching

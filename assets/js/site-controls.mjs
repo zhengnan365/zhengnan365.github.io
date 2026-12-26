@@ -38,6 +38,20 @@ function updateControlLabels(doc) {
   themeButton?.setAttribute('aria-label', root.dataset.theme === 'dark' ? 'Switch to light theme' : '切换到深色模式');
 }
 
+export function initializePublicationCounts(doc = document) {
+  const section = doc.querySelector('#publications');
+  if (!section) return;
+  const archive = section.querySelector('.older-publications');
+  const counts = section.querySelectorAll('[data-publication-count]');
+  const update = () => {
+    counts.forEach(count => {
+      count.textContent = archive?.open ? count.dataset.totalCount : count.dataset.recentCount;
+    });
+  };
+  archive?.addEventListener('toggle', update);
+  update();
+}
+
 export function initializeSiteControls(doc = document, storage) {
   const root = doc.documentElement;
   if (storage === undefined) {
@@ -48,6 +62,7 @@ export function initializeSiteControls(doc = document, storage) {
   root.dataset.lang = getSaved('site-language') === 'en' ? 'en' : 'zh';
   root.dataset.theme = getSaved('site-theme') === 'dark' ? 'dark' : 'light';
   updateControlLabels(doc);
+  initializePublicationCounts(doc);
 
   doc.querySelector('[data-language-toggle]')?.addEventListener('click', () => {
     root.dataset.lang = nextLanguage(root.dataset.lang);

@@ -117,7 +117,7 @@ header .profile-affiliations a:focus-visible autocolor { color: #069; }
 .project { display: list-item; margin: 0 0 1rem; }
 .timeline-item h3,
 .timeline-item h4,
-.project h3 { display: inline; margin: 0; color: inherit; font-size: 1em; font-weight: 600; }
+.project h3 { display: inline; margin: 0; color: inherit; font-size: 1em; font-weight: 400; }
 .timeline-item p,
 .project p { display: inline; margin: 0 0 0 .35em; color: #666; font-size: 1em; }
 html[data-theme="dark"] .timeline-item p,

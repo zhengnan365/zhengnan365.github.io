@@ -1,8 +1,9 @@
-{% assign publications_by_year = site.data.publications.main | group_by: "year" | sort: "name" | reverse %}
-{% assign newest_year = publications_by_year.first.name | plus: 0 %}
-{% assign recent_cutoff = newest_year | minus: 2 %}
-{% assign oldest_year = publications_by_year.last.name | plus: 0 %}
-<h2 class="pub-section-title"><span class="i18n-zh">论文</span><span class="i18n-en">Publications</span><small class="pub-total"><span class="i18n-zh">（共{{ site.data.publications.main.size }}篇）</span><span class="i18n-en">({{ site.data.publications.main.size }} total)</span></small></h2>
+{% assign current_year = site.time | date: "%Y" | plus: 0 %}
+{% assign recent_cutoff = current_year | minus: 1 %}
+{% assign available_publications = site.data.publications.main | where_exp: "paper", "paper.year <= current_year" %}
+{% assign recent_publications = available_publications | where_exp: "paper", "paper.year >= recent_cutoff" %}
+{% assign publications_by_year = available_publications | group_by: "year" | sort: "name" | reverse %}
+<h2 class="pub-section-title"><span class="i18n-zh">论文</span><span class="i18n-en">Publications</span><small class="pub-total"><span class="i18n-zh">（共<span data-publication-count data-recent-count="{{ recent_publications.size }}" data-total-count="{{ available_publications.size }}">{{ recent_publications.size }}</span>篇）</span><span class="i18n-en">(<span data-publication-count data-recent-count="{{ recent_publications.size }}" data-total-count="{{ available_publications.size }}">{{ recent_publications.size }}</span> total)</span></small></h2>
 <div class="publications">
 {% for year_group in publications_by_year %}
   {% assign group_year = year_group.name | plus: 0 %}
@@ -11,7 +12,7 @@
     <ol class="bibliography">{% for link in year_group.items %}{% include publication-item.html link=link %}{% endfor %}</ol>
   {% endif %}
 {% endfor %}
-{% if oldest_year < recent_cutoff %}
+{% if available_publications.size > recent_publications.size %}
 <details class="older-publications">
   <summary><span class="i18n-zh">更多</span><span class="i18n-en">More</span></summary>
   {% for year_group in publications_by_year %}

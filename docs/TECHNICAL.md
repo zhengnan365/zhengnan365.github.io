@@ -38,7 +38,7 @@ index.md 现在只负责遍历 _data/navigation.yml 并按 template 字段调用
 | 科研项目 | _data/projects.yml | _includes/sections/projects.html |
 | 论文 | _data/publications.yml 和 _data/overrides.yml | _includes/publications.md |
 | 专利 | _data/patents.yml | _includes/sections/patents.html |
-| 获奖 | _data/awards.yml | _includes/sections/awards.html |
+| 奖励与荣誉 | _data/awards.yml | _includes/sections/awards.html |
 | 教学 | _data/teaching.yml | _includes/sections/teaching.html |
 | 人才培养 | _data/students.yml | _includes/sections/students.html |
 | 新闻动态 | _data/news.yml | _includes/sections/news.html |
@@ -86,6 +86,8 @@ enabled 为 false 时，_includes/navigation.html 不输出该导航项，index.
 4. _data/journal_metrics.yml 添加影响因子、中科院分区和 JCR 分区。
 5. 脚本同时写入 _data/publications.yml 和 assets/data/site-data.json。
 6. Jekyll 模板或本地静态页面读取处理后的数据。
+
+论文默认显示构建年份及前一年的记录（例如2026年显示2025—2026年），较早记录放在“更多”中，未来年份记录暂不展示。标题篇数按当前可见范围统计：收起时为近两年篇数，展开时为全部已到年份篇数；中英文计数同步变化。筛选和计数由模板读取实际数据计算，自动同步论文或跨年重新构建后随之更新。
 
 不要直接编辑 _data/publications.yml 或 assets/data/site-data.json。需要修正论文标题、作者顺序、通讯作者、排除项或链接时，在 _data/overrides.yml 中按 DOI 或 OpenAlex ID 添加覆盖。
 
