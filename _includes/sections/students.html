@@ -2,7 +2,7 @@
   <h2><span class="i18n-zh">人才培养</span><span class="i18n-en">Student Mentoring</span></h2>
 
   <div class="student-subsection">
-    <h3><span class="i18n-zh"><span class="student-subsection-dot" aria-hidden="true">●</span>指导竞赛</span><span class="i18n-en"><span class="student-subsection-dot" aria-hidden="true">●</span>Competition Mentoring</span></h3>
+    <h3><span class="i18n-zh"><span class="student-subsection-dot" aria-hidden="true">●</span>竞赛与项目指导</span><span class="i18n-en"><span class="student-subsection-dot" aria-hidden="true">●</span>Competition and Project Mentoring</span></h3>
     <ol class="student-competition-list">{% for item in site.data.students.competition_awards %}
       <li>{% if item.year %}<span>{{ item.year }}</span> {% endif %}<span class="i18n-zh">{{ item.title_zh }}{% if item.count and item.count > 1 %} ×{{ item.count }}{% endif %}{% if item.students_zh %}（指导学生：{{ item.students_zh }}）{% endif %}</span><span class="i18n-en">{{ item.title_en }}{% if item.count and item.count > 1 %} ×{{ item.count }}{% endif %}{% if item.students_en %} (Students: {{ item.students_en }}){% endif %}</span></li>
     {% endfor %}</ol>

@@ -153,7 +153,7 @@ courses:
 
 ### 人才培养：students.yml
 
-`competition_awards` 维护“指导竞赛”，可用 `students_zh/students_en` 注明已有资料确认的学生姓名，不推断团队成员。`students` 维护“学生培养”，按学生记录升学、大创、专利等成果。竞赛奖项统一放在前者，不再在学生名下重复列出；国家级大创保留在对应学生名下。`achievements: []` 可保留暂无其他成果的学生资料，页面暂不列出空条目。`count` 大于 1 时，页面自动显示“×数量”：
+`competition_awards` 维护“竞赛与项目指导”，统一记录竞赛奖项及国家级大学生创新训练计划项目，可用 `students_zh/students_en` 注明已有资料确认的学生姓名，不推断团队成员。`students` 维护“学生培养”，按学生记录升学、论文、专利等成果。竞赛与大创只在前者展示一次，不再在学生名下重复列出。`achievements: []` 可保留暂无其他成果的学生资料，页面暂不列出空条目。`count` 大于 1 时，页面自动显示“×数量”：
 
 ```yaml
 competition_awards:

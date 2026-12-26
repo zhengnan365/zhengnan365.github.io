@@ -166,3 +166,7 @@ enabled 为 false 时，_includes/navigation.html 不输出该导航项，index.
 ## 9. 文件管理规则
 
 图片放在 assets/img/，简历和可下载文件放在 assets/files/。不要提交 _site、.jekyll-cache、__pycache__、临时截图或本地预览生成物。docs/ 用于维护文档，不参与网站页面展示。
+
+### 列表标记
+
+普通条目统一使用实心圆点（disc），学生个人条目下的成果等嵌套条目使用空心圆点（circle）。教学论文、竞赛与项目指导、学生名单保留数字编号（decimal）；论文和专利已有独立排版，保持原有无标记列表。列表样式由 assets/css/site-overrides.css 显式设置。

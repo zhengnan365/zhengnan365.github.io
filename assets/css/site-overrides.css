@@ -83,7 +83,7 @@ header .profile-affiliations a:focus-visible autocolor { color: #069; }
   border: 0;
 }
 
-.topic-grid { display: block; padding-left: 1.25rem; margin-bottom: 20px; }
+.topic-grid { display: block; padding-left: 1.25rem; margin-bottom: 20px; list-style: disc outside; }
 .topic-card { display: list-item; margin: 0 0 1rem; }
 .topic-card h3 { display: block; margin: 0; color: inherit; font-size: 1em; }
 .topic-card p { display: block; margin: .3rem 0 0; font-size: .9em; line-height: 1.65; }
@@ -94,17 +94,17 @@ header .profile-affiliations a:focus-visible autocolor { color: #069; }
 .student-subsection:first-of-type { padding-top: 0; border-top: 0; }
 .student-subsection > h3 { margin: 0 0 .65rem; }
 .student-subsection-dot { display: inline-block; margin-right: .55em; font-size: .52em; vertical-align: .16em; }
-.student-competition-list { margin: 0; padding-left: 1.65rem; }
+.student-competition-list { margin: 0; padding-left: 1.65rem; list-style: decimal outside; }
 .student-competition-list li { margin: 0 0 .45rem; font-weight: 400; }
-.student-person-list { margin: 0; padding-left: 1.65rem; }
+.student-person-list { margin: 0; padding-left: 1.65rem; list-style: decimal outside; }
 .student-person { margin: 0 0 1rem; padding-left: .15rem; }
 .student-person-title { margin: 0 0 .35rem; font-weight: 600; }
-.student-achievement-list { margin: 0; padding-left: 1.35rem; }
+.student-achievement-list { margin: 0; padding-left: 1.35rem; list-style: circle outside; }
 .student-achievement-list li { margin: 0 0 .3rem; font-weight: 400; }
 .student-group p { margin: 0 0 .45rem; }
 .student-group h4 { margin: 0 0 .35rem; font-size: 1em; }
 .student-year { margin: .7rem 0 .25rem; font-size: .92em; color: #043361; }
-.student-list { margin: 0; padding-left: 1.25rem; }
+.student-list { margin: 0; padding-left: 1.25rem; list-style: disc outside; }
 .student-list li { margin-bottom: .45rem; }
 .student-profile-list { display: grid; gap: .65rem; margin: 0; padding: 0; list-style: none; }
 .student-profile { padding-left: .85rem; border-left: 2px solid #d3dce5; }
@@ -191,13 +191,13 @@ html[data-theme="dark"] .project p { color: #b7bac3; }
 .contact-row { display: grid; grid-template-columns: 20px minmax(0, 1fr); column-gap: 10px; align-items: start; margin-bottom: .75rem; }
 .contact-row > i { color: #043361; margin-top: .28em; text-align: center; }
 .contact-row p { margin: 0; overflow-wrap: anywhere; }
-.software-list { padding-left: 1.25rem; }
+.software-list { padding-left: 1.25rem; list-style: disc outside; }
 .software-list li { margin-bottom: .7rem; }
 .software-list a { font-weight: 700; margin-right: .55rem; }
 .teaching-group ol,
 .teaching-group ul { margin: 0; padding-left: 1.65rem; }
-.teaching-group ul { list-style-type: circle; }
-.teaching-group ol { list-style-type: decimal; }
+.teaching-group ul { list-style: disc outside; }
+.teaching-group ol { list-style: decimal outside; }
 .teaching-group li { margin: 0 0 .45rem; font-weight: 400; }
 .back-to-top {
   position: fixed;

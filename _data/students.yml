@@ -1,5 +1,5 @@
-# 人才培养：competition_awards 为指导竞赛；students 为逐人培养成果。
-# 竞赛奖项仅在指导竞赛中展示，可用 students_zh/en 注明已确认的学生；大创、升学和专利放在学生名下。
+# 人才培养：competition_awards 为竞赛与项目指导；students 为逐人培养成果。
+# 竞赛奖项和大创项目统一展示，可用 students_zh/en 注明已确认的学生；升学和专利放在学生名下。
 # achievements 为空时保留学生资料，页面暂不重复列出该学生。
 # count 大于 1 时，页面自动在该成果后显示“×数量”。
 competition_awards:
@@ -42,6 +42,11 @@ competition_awards:
     title_en: Third Prize, China Graduate Energy Equipment Innovation Design Competition
     students_zh: 陈功
     students_en: Chen Gong
+  - year: 2025
+    title_zh: 国家级大学生创新训练计划项目
+    title_en: National Undergraduate Innovation Training Program Project
+    students_zh: 英笑
+    students_en: Ying Xiao
 
 students:
   - grade_zh: 2024级
@@ -71,8 +76,6 @@ students:
     achievements:
       - text_zh: 保研：河海大学
         text_en: Recommended for postgraduate study at Hohai University
-      - text_zh: 2025 国家级大学生创新训练计划（国家级大创）
-        text_en: 2025 National College Students Innovation and Entrepreneurship Training Program
       - text_zh: 申请发明专利一项
         text_en: Filed one invention patent application
   - grade_zh: 2023级
