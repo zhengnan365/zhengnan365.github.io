@@ -171,4 +171,4 @@ enabled 为 false 时，_includes/navigation.html 不输出该导航项，index.
 
 ### 列表标记
 
-普通条目统一使用实心圆点（disc），学生个人条目下的成果等嵌套条目使用空心圆点（circle）。教学论文、竞赛与项目指导、学生名单保留数字编号（decimal）；论文和专利已有独立排版，保持原有无标记列表。列表样式由 assets/css/site-overrides.css 显式设置。
+小标题前保留实心圆点（student-subsection-dot），其下普通条目（含奖励与荣誉、科研项目、教学、开源软件等）及学生个人成果统一使用空心圆点（circle）。教学论文、竞赛与项目指导、学生名单保留数字编号（decimal）；论文和专利已有独立排版，保持原有无标记列表。列表样式由 assets/css/site-overrides.css 显式设置。
