@@ -87,7 +87,7 @@ enabled 为 false 时，_includes/navigation.html 不输出该导航项，index.
 5. 脚本同时写入 _data/publications.yml 和 assets/data/site-data.json。
 6. Jekyll 模板或本地静态页面读取处理后的数据。
 
-论文默认显示构建年份及前一年的记录（例如2026年显示2025—2026年），较早记录放在“更多”中，未来年份记录暂不展示。标题篇数按当前可见范围统计：收起时为近两年篇数，展开时为全部已到年份篇数；中英文计数同步变化。筛选和计数由模板读取实际数据计算，自动同步论文或跨年重新构建后随之更新。
+论文默认显示构建年份及前一年的记录（例如2026年显示2025—2026年），其他年份放在“更多”中。标题“共XX篇”始终统计抓取、去重及人工修正后收录的全部论文（site.data.publications.main.size），不受年份筛选或展开、收起影响；中英文总数一致，论文同步后自动重新计算。
 
 不要直接编辑 _data/publications.yml 或 assets/data/site-data.json。需要修正论文标题、作者顺序、通讯作者、排除项或链接时，在 _data/overrides.yml 中按 DOI 或 OpenAlex ID 添加覆盖。
 
